@@ -1,7 +1,33 @@
 {
-  "latestVersion": "1.6.0.0",
-  "downloadUrl": "https://github.com/BBerryLife/Zalo10/releases/download/1.6.0.0/Zalo10-1_6_0_0.bar",
+  "latestVersion": "1.7.0.0",
+  "downloadUrl": "https://github.com/BBerryLife/Zalo10/releases/download/1.7.0.0/Zalo10-1_7_0_0.bar",
   "changelog": [
+    {
+      "version": "1.7.0",
+      "items": [
+        "NEW: Add experimental 1:1 video calling (Zalo10 <-> Zalo) with camera on/off and front/back switch, plus a speaker button on the call screen for voice and video calls",
+        "NEW: Incoming calls now show an Accept / Decline dialog when the app is minimized or closed (experimental, still work in progress)",
+        "NEW: One .bar for all BB10 devices: call audio is now tuned per device model",
+        "NEW: Add real Zalo stickers: a new Zalo tab in the sticker panel with the packs of your Zalo account",
+        "NEW: Add Capture Screen: edit a screenshot with text boxes and a pen before sending it in a chat",
+        "NEW: Add Group info page (tap the group name or picture); tapping the header of a 1-1 chat opens that person's profile",
+        "NEW: Add Add Contact: find a person by phone number, send a friend request or a message",
+        "NEW: Chats tab now lists group conversations too, with a pull-down filter (All / Chats / Groups / Unread)",
+        "NEW: Groups tab rebuilt with grid / list views, search and Create group. Contacts also gets grid / list, and Settings > Appearance sets the tiles per row",
+        "NEW: Add Vietnamese, Chinese, Korean and Japanese languages (Settings > General > Language)",
+        "NEW: Phone sync now imports photos, files, links, calls and stickers, and has a Match Conversations page for chats it could not match",
+        "IMPROVE: Emoji panel redone in BBM style: system emoji that open below the input bar, with more emoji available in Settings",
+        "IMPROVE: Smoother chat view, and photos / GIFs / stickers are now cached permanently so they survive a restart",
+        "IMPROVE: The Hub account is updated instead of re-created, so your alert tone is kept",
+        "IMPROVE: Better call audio / video performance",
+        "IMPROVE: Zalo10Headless is now part of the Zalo10 repository and can use the 128 MB headless memory class (with the headless-mem addon)",
+        "IMPROVE: Various other small interface fixes",
+        "FIX: Fixed the chat jumping while photos and stickers load",
+        "FIX: Fixed photos turning into grey boxes after a restart",
+        "FIX: Fixed files and videos stuck on \"Sending...\"",
+        "FIX: Fixed an endless reconnect loop when Zalo rejects the session key"
+      ]
+    },
     {
       "version": "1.6.0",
       "items": [
