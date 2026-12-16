@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="/icon.png">
+<title>Trellis — Hỗ trợ TLS 1.3 toàn hệ thống và tài khoản OAuth2 cho BlackBerry 10</title>
+<link rel="stylesheet" href="/Pages/src/berrylife.css">
+<script>(function(){try{var t=localStorage.getItem("bl_theme");if(t==="dark"||t==="light"){document.documentElement.className+=" theme-"+t;}}catch(e){}})();</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-brand"><a href="/index.html"><h1>BBerryLife</h1><p>Everything for BlackBerry Users</p></a></div>
+    <div class="header-follow"></div>
+  </div>
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/index.html" class="i18n" data-en="Home">Trang Chủ</a>
+      <a href="/Pages/Category/Tutorials/Tutorials.html" class="i18n" data-en="Guides">Hướng Dẫn</a>
+      <a href="/Pages/Category/Apps/Apps.html" class="i18n" data-en="Apps">Ứng Dụng</a>
+      <a href="/Pages/Category/Games/Games.html" class="i18n" data-en="Games">Games</a>
+      <a href="/Pages/Category/Themes/Themes.html" class="i18n" data-en="Themes">Themes</a>
+      <a href="/Pages/Category/Tips/Tips.html" class="i18n" data-en="Tips &amp; Tricks">Mẹo &amp; Thủ Thuật</a>
+      <a href="/Pages/Blog/Blog.html" class="i18n" data-en="All Posts">Tất Cả Bài Viết</a>
+    </div>
+  </nav>
+</header>
+
+<div class="site-wrapper">
+  <main>
+    <article class="article-wrap">
+
+      <div class="cover-img-wrap" id="coverImgWrap">
+        <img class="cover-img" src="https://raw.githubusercontent.com/BBerryLife/BBerrylife.github.io/main/Media/Trellis/cover.png" alt="Trellis Cover">
+      </div>
+
+      <div class="article-header">
+        <div class="article-meta">
+          <span class="tag i18n" style="background:#e8f4f8;color:#17a2b8" data-en="APP">ỨNG DỤNG</span>
+          <span class="tag" style="background:#e3f2fd;color:#1976d2">BLACKBERRY 10</span>
+          <span class="tag" style="background:#fce4ec;color:#c62828">ROOT</span>
+        </div>
+        <h1 class="i18n" data-en="Trellis — System-wide TLS 1.3 and OAuth2 Accounts for BlackBerry 10">Trellis — Hỗ trợ TLS 1.3 toàn hệ thống và tài khoản OAuth2 cho BlackBerry 10</h1>
+        <div class="article-date">Cập nhật lần cuối: 17/12/2026</div>
+      </div>
+
+      <div class="article-body">
+
+<div class="note note-yellow i18n" data-en="<strong>Note:</strong> This is an unsigned bar, so your BlackBerry 10 device <strong>must be rooted</strong>. The pre-rooted ROM can be downloaded <a href=&quot;https://bberrylife.github.io/Pages/Preroot-Autoloaders.html&quot;><strong>here</strong></a>.">
+  <strong>Lưu ý:</strong> Đây là unsigned bar, thiết bị BlackBerry 10 của bạn <strong>bắt buộc phải được root</strong>. ROM root sẵn tải tại <a href="https://bberrylife.github.io/Pages/Preroot-Autoloaders.html"><strong>đây</strong></a>.
+</div>
+
+<h2 id="gioi-thieu" class="i18n" data-en="What is Trellis?">Trellis là gì?</h2>
+<p class="i18n" data-en="Trellis is an app by <strong>JBraddockm</strong> (GitHub: <a href=&quot;https://github.com/JBraddockm&quot; target=&quot;_blank&quot;><strong>JBraddockm</strong></a>) that merges two projects the author has been working on: <strong>system-wide TLS 1.3 support</strong> and <strong>OAuth2 accounts in Hub</strong>. Current version: <strong>1.0.0.7</strong>.">Trellis là ứng dụng của <strong>JBraddockm</strong> (GitHub: <a href="https://github.com/JBraddockm" target="_blank"><strong>JBraddockm</strong></a>), gộp hai dự án mà tác giả đang thực hiện: hỗ trợ <strong>TLS 1.3 toàn hệ thống</strong> và <strong>tài khoản OAuth2 trong Hub</strong>. Phiên bản hiện tại: <strong>1.0.0.7</strong>.</p>
+<p class="i18n" data-en="System-wide TLS 1.3 is a big undertaking and it needs a lot of testing. The author asks you to try it and report how it goes.">Hỗ trợ TLS 1.3 toàn hệ thống là một công việc lớn và cần được kiểm thử nhiều. Tác giả mong bạn cài thử và phản hồi kết quả sử dụng.</p>
+
+<h2 id="tinh-nang" class="i18n" data-en="Features">Tính năng</h2>
+<ul>
+  <li class="i18n" data-en="<strong>System-wide TLS 1.3:</strong> encrypted connections from the device use TLS 1.3. The Device Setup screen shows which components use the new libraries: Browser, PIM (Hub, Contacts, Calendar), File Manager (WebDAV) and QtNetwork."><strong>TLS 1.3 toàn hệ thống:</strong> các kết nối mã hóa từ thiết bị dùng TLS 1.3. Màn hình Device Setup cho thấy các thành phần đang dùng thư viện mới: Browser, PIM (Hub, Contacts, Calendar), File Manager (WebDAV) và QtNetwork.</li>
+  <li class="i18n" data-en="<strong>OAuth2 accounts in Hub:</strong> add Outlook (Personal) and Gmail (Email, Contacts and Calendar) accounts. Not limited to Gmail or Outlook: any email provider with OAuth2 support works with the correct config."><strong>Tài khoản OAuth2 trong Hub:</strong> thêm tài khoản Outlook (Personal) và Gmail (Email, Contacts và Calendar). Không giới hạn ở Gmail hay Outlook, ứng dụng hỗ trợ mọi nhà cung cấp email có OAuth2 nếu cấu hình đúng.</li>
+  <li class="i18n" data-en="<strong>Device Setup:</strong> shows the device status and tells you if there is a problem, with Re-Swap, Restore and Refresh buttons."><strong>Device Setup:</strong> hiển thị trạng thái thiết bị và cho biết nếu có vấn đề, kèm các nút Re-Swap, Restore và Refresh.</li>
+  <li class="i18n" data-en="<strong>Automatic setup:</strong> just install the <code>.bar</code> file; the app downloads the required libraries and sets up the device for you."><strong>Tự động thiết lập:</strong> chỉ cần cài file <code>.bar</code>, ứng dụng tự tải các thư viện cần thiết và cài đặt thiết bị cho bạn.</li>
+  <li class="i18n" data-en="<strong>No background process:</strong> the app has no always-running background process and does not need to be running for TLS 1.3 and OAuth2 to work."><strong>Không có tiến trình nền:</strong> ứng dụng không chạy nền liên tục và không cần mở để TLS 1.3 và OAuth2 hoạt động.</li>
+  <li class="i18n" data-en="<strong>Self-update:</strong> supported but off by default. You can enable it in Settings or check for updates manually from time to time."><strong>Tự cập nhật:</strong> hỗ trợ tự cập nhật nhưng tắt theo mặc định. Bạn có thể bật trong Settings hoặc thỉnh thoảng kiểm tra cập nhật thủ công.</li>
+</ul>
+
+<div class="image-gallery">
+  <img src="https://raw.githubusercontent.com/BBerryLife/BBerrylife.github.io/main/Media/Trellis/IMG_20261216_211638.png" alt="Trellis - Màn hình Set up Trellis on this device">
+  <img src="https://raw.githubusercontent.com/BBerryLife/BBerrylife.github.io/main/Media/Trellis/IMG_20261216_213913.png" alt="Trellis - Add Account với Outlook (Personal) và Gmail">
+  <img src="https://raw.githubusercontent.com/BBerryLife/BBerrylife.github.io/main/Media/Trellis/IMG_20261216_214041.png" alt="Trellis - Device Setup hiển thị TLS 1.3 in Use và các ứng dụng đang dùng thư viện">
+</div>
+
+<h2 id="tai-xuong" class="i18n" data-en="Download">Tải xuống</h2>
+<p class="i18n" data-en="Direct download link:">Link tải trực tiếp:</p>
+<a class="btn-inline btn-primary i18n" href="https://github.com/JBraddockm/trellis/releases/download/latest/trellis-1.0.0.7.bar" target="_blank" data-en="Download trellis-1.0.0.7.bar">Tải trellis-1.0.0.7.bar</a>
+<p class="i18n" data-en="Backup link (Google Drive):">Link dự phòng (Google Drive):</p>
+<a class="btn-inline btn-primary i18n" href="https://drive.google.com/drive/folders/1WIIt06NmXMEyUJDGj9G9jXOPJ6VKK1Zk?usp=drive_link" target="_blank" data-en="Download Trellis - Google Drive">Tải Trellis - Google Drive</a>
+
+<div class="toc">
+  <div class="toc-title i18n" data-en="&#9656; Contents">&#9656; Nội dung bài viết</div>
+  <ol>
+    <li><a href="#gioi-thieu" class="i18n" data-en="Introduction — What is Trellis?">Giới thiệu — Trellis là gì?</a></li>
+    <li><a href="#tinh-nang" class="i18n" data-en="Features">Tính năng</a></li>
+    <li><a href="#tai-xuong" class="i18n" data-en="Download">Tải xuống</a></li>
+    <li><a href="#huong-dan" class="i18n" data-en="Installation and usage guide">Hướng dẫn cài đặt và sử dụng</a></li>
+    <li><a href="#luu-y" class="i18n" data-en="Notes">Lưu ý</a></li>
+  </ol>
+</div>
+
+<h2 id="huong-dan" class="i18n" data-en="Installation and usage guide">Hướng dẫn cài đặt và sử dụng</h2>
+<ol>
+  <li class="i18n" data-en="Make sure your BB10 device is rooted and has <strong>Development Mode</strong> enabled.">Đảm bảo thiết bị BB10 của bạn đã được root và bật <strong>Chế độ phát triển (Development Mode)</strong>.</li>
+  <li class="i18n" data-en="Download the <code>.bar</code> file to your computer, then use <strong>Sachesi</strong>, <strong>DBBT</strong> or <strong>Bar Installer</strong> to sideload it onto your phone. Only install the <code>.bar</code> file; nothing else is needed.">Tải file <code>.bar</code> về máy tính, rồi dùng <strong>Sachesi</strong>, <strong>DBBT</strong> hoặc <strong>Bar Installer</strong> để sideload vào điện thoại. Chỉ cài file <code>.bar</code>, không cần cài gì thêm.</li>
+  <li class="i18n" data-en="Open Trellis and tap <strong>Set Up</strong>. The app downloads the required libraries and sets up the device, which takes about a minute.">Mở Trellis và chọn <strong>Set Up</strong>. Ứng dụng tự tải các thư viện cần thiết và thiết lập thiết bị, mất khoảng một phút.</li>
+  <li class="i18n" data-en="The app needs to restart PIM, which may take a moment depending on the device, especially after a reboot.">Ứng dụng cần khởi động lại PIM, có thể mất một lúc tùy thiết bị, nhất là sau khi reboot.</li>
+  <li class="i18n" data-en="To add an account, tap <strong>Add Account</strong> and choose Outlook (Personal) or Gmail. You need the <strong>ChromeBerry</strong> browser to log in to Gmail/Outlook.">Để thêm tài khoản, chọn <strong>Add Account</strong> rồi chọn Outlook (Personal) hoặc Gmail. Cần dùng trình duyệt <strong>ChromeBerry</strong> để đăng nhập Gmail/Outlook.</li>
+  <li class="i18n" data-en="If Outlook asks for a passkey during login, click <strong>Cancel</strong>. If the browser shows an error, refresh the page; it usually goes through.">Nếu Outlook hỏi passkey khi đăng nhập, bấm <strong>Cancel</strong>. Nếu trình duyệt báo lỗi, hãy tải lại trang, thường sẽ qua được.</li>
+  <li class="i18n" data-en="After a reboot, once you receive the root notification, the app re-enables TLS and OAuth2. Give Hub, Contacts and Calendar time to settle.">Sau khi reboot, khi nhận được thông báo root, ứng dụng sẽ bật lại TLS và OAuth2. Hãy cho Hub, Contacts và Calendar một lúc để ổn định.</li>
+</ol>
+
+<h2 id="luu-y" class="i18n" data-en="Notes">Lưu ý</h2>
+<ul>
+  <li class="i18n" data-en="<strong>Root requirement:</strong> the device must be rooted. A pre-rooted ROM is available <a href=&quot;https://bberrylife.github.io/Pages/Preroot-Autoloaders.html&quot;><strong>here</strong></a>"><strong>Yêu cầu root:</strong> thiết bị cần được root. ROM root sẵn ở <a href="https://bberrylife.github.io/Pages/Preroot-Autoloaders.html"><strong>đây</strong></a></li>
+  <li class="i18n" data-en="<strong>Gmail:</strong> after a restart you will get a warning notification, because the app defaults to the built-in OAuth2 credentials, which Google blocks. Wait until the app finishes its job, and Gmail, Contacts and Calendar will fix themselves."><strong>Gmail:</strong> sau khi khởi động lại, bạn sẽ nhận thông báo cảnh báo vì ứng dụng mặc định dùng thông tin OAuth2 tích hợp sẵn mà Google chặn. Hãy đợi ứng dụng làm xong, Gmail, Contacts và Calendar sẽ tự được sửa.</li>
+  <li class="i18n" data-en="<strong>If something seems wrong:</strong> open Device Setup. It will show you if there is a problem."><strong>Khi có sự cố:</strong> mở Device Setup, màn hình này sẽ cho bạn biết nếu có vấn đề.</li>
+  <li class="i18n" data-en="<strong>Do not share the libraries on their own:</strong> the author asks that the libraries are not shared separately. Download the app only from the links in this post; it will not be hosted on any app store."><strong>Không chia sẻ thư viện riêng lẻ:</strong> tác giả đề nghị không chia sẻ các thư viện một mình. Chỉ tải ứng dụng từ các link trong bài viết này, ứng dụng sẽ không được đưa lên bất kỳ kho ứng dụng nào.</li>
+</ul>
+
+      </div>
+
+      
+<div class="source-box">
+<p><strong class="i18n" data-en="App author:">Tác giả ứng dụng:</strong> JBraddockm – <a href="https://github.com/JBraddockm" target="_blank">JBraddockm</a> (<a href="https://github.com/JBraddockm/trellis" target="_blank">trellis</a>)</p>
+<p class="i18n-datefmt"><span class="i18n" data-en="Published on: ">Đăng ngày: </span>17 tháng 12 năm 2026</p>
+</div>
+<div class="article-footer">
+        <a href="/index.html" class="btn-outline">&#8592; Về Trang Chủ</a>
+        <a href="/Pages/Blog/Blog.html" class="btn-solid">Xem Thêm Bài Viết &#8594;</a>
+      </div>
+
+    </article>
+  </main>
+
+  <aside class="sidebar">
+<style>
+.follow-box { margin-bottom: 22px; }
+.follow-box-archive {
+  background: #6b8f3e !important;
+  background: -webkit-linear-gradient(315deg, #7aa346 0%, #567230 100%) !important;
+  background: linear-gradient(135deg, #7aa346 0%, #567230 100%) !important;
+  border-color: #567230 !important;
+}
+.follow-box-archive h3 { color: #fff !important; }
+.follow-box-archive p  { color: #e8f2d8 !important; opacity: 1 !important; }
+.follow-box-archive a  { color: #567230 !important; }
+.follow-box-bbworld {
+  background: #2f6fb0 !important;
+  background: -webkit-linear-gradient(315deg, #3a82cc 0%, #1f4f86 100%) !important;
+  background: linear-gradient(135deg, #3a82cc 0%, #1f4f86 100%) !important;
+  border-color: #1f4f86 !important;
+}
+.follow-box-bbworld h3 { color: #fff !important; }
+.follow-box-bbworld p  { color: #dcebfa !important; opacity: 1 !important; }
+.follow-box-bbworld a  { color: #1f4f86 !important; }
+</style>
+<div class="sidebar-sticky">
+  <div class="follow-box">
+    <h3 class="i18n" data-en="Follow Us">Theo Dõi Chúng Tôi</h3>
+    <p class="i18n" data-en="Get the latest BlackBerry news on Facebook">Cập nhật tin tức mới nhất về BlackBerry trên Facebook</p>
+    <a href="https://www.facebook.com/BBerryLife/" target="_blank" class="i18n" data-en="Follow Facebook">Theo Dõi Facebook</a>
+  </div>
+  <div class="follow-box follow-box-archive">
+    <h3 class="i18n" data-en="Archive">Kho Lưu Trữ</h3>
+    <p class="i18n" data-en="Download ROMs, autoloaders and BB10 resources from our archive">Tải xuống ROM, autoloader và tài nguyên BB10 từ archive của chúng tôi</p>
+    <a href="https://drive.google.com/drive/folders/1AeaAt9HJ3sx7v6BJJJf3LbTybAUMaAAp?usp=drive_link" target="_blank" class="i18n" data-en="Go to Archive">Truy Cập Archive</a>
+  </div>
+  <div class="sidebar-box">
+    <h3 class="sidebar-title i18n" data-en="Categories">Danh Mục</h3>
+    <div class="cat-group">
+      <div class="cat-group-label i18n" data-en="Operating System">Hệ Điều Hành</div>
+      <div class="cat-links">
+        <a href="/Pages/Category/BlackBerry%2010/BlackBerry-10.html" style="color:#2196f3;border:2px solid #2196f3">BlackBerry 10</a>
+        <a href="/Pages/Category/BlackBerry%207.1/BlackBerry-7-1.html" style="color:#00bcd4;border:2px solid #00bcd4">BlackBerry 7.1</a>
+        <a href="/Pages/Category/BlackBerry%206/BlackBerry-6.html" style="color:#009688;border:2px solid #009688">BlackBerry 6</a>
+      </div>
+    </div>
+  </div>
+  <div class="follow-box follow-box-bbworld" style="margin-top:22px">
+    <h3 class="i18n" data-en="BlackBerry World">BlackBerry World</h3>
+    <p class="i18n" data-en="Apps for BlackBerry 10 — the original app store, restored by myblackberry.ru">Apps for BlackBerry 10 — kho ứng dụng gốc được myblackberry.ru khôi phục</p>
+    <a href="https://myblackberry.ru/blackberry-world/" target="_blank" rel="noopener" class="i18n" data-en="Go to BlackBerry World">Truy Cập BlackBerry World</a>
+  </div>
+</div>
+</aside>
+
+</div>
+
+<script src="/Pages/src/berrylife.js"></script>
+</body>
+</html>
