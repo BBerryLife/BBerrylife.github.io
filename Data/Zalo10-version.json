@@ -1,7 +1,39 @@
 {
-  "latestVersion": "1.7.0.0",
-  "downloadUrl": "https://github.com/BBerryLife/Zalo10/releases/download/1.7.0.0/Zalo10-1_7_0_0.bar",
+  "latestVersion": "1.7.2.0",
+  "downloadUrl": "https://github.com/BBerryLife/Zalo10/releases/download/1.7.2.0/Zalo10-1_7_2_0.bar",
   "changelog": [
+    {
+      "version": "1.7.2",
+      "items": [
+        "NEW: Add Compact Mode: display text messages without bubbles, using smaller text and tighter spacing; photos, files, links and stickers keep their usual appearance",
+        "NEW: Add Live Active Frame Messages: show the latest conversations and unread count on the minimized app tile, with an option to show the Zalo10 cover image instead",
+        "NEW: Add Slim Chat View: hide the chat action bar and move chat actions into a menu button in the header; swipe right from the left edge to go back",
+        "NEW: Add display options to move your messages to the right, show or hide the Pinboard, and enable or disable Feeds",
+        "IMPROVE: Move the Groups View (Grid / List) selector into Settings > Appearance",
+        "IMPROVE: Restore the BBM-style pull-down filter on the Chats list (All / Chats / Groups / Unread), with a one-time guide for first-time users",
+        "IMPROVE: Render a whole run of consecutive merged messages as one list item",
+        "IMPROVE: Load Contacts and Invites page by page while scrolling; request contact, group and invite avatars only for rows near the screen and pace downloads",
+        "IMPROVE: Index Sticker Shop pack lookups instead of repeatedly scanning the full catalog",
+        "IMPROVE: Process encrypted phone-sync downloads in small blocks to reduce memory pressure on large downloads",
+        "FIX: Restore the BlackBerry Hub instant-preview notification icon",
+        "FIX: Restore native pull-down filtering and swipe-back navigation in chat pages",
+        "FIX: Make mute and block action icons reflect the current conversation state",
+        "FIX: Restore call-icon sizing in the Hub reply card",
+        "FIX: Prevent list-position glitches when rows are inserted or lists are rebuilt"
+      ]
+    },
+    {
+      "version": "1.7.1",
+      "items": [
+        "IMPROVE: Display delivery status (sending / sent / seen) on the last 2 message bubbles",
+        "IMPROVE: Replace chat bubbles with nine-slice BBM-style bubbles and add a Merged / Separate toggle in Settings",
+        "IMPROVE: Make chats faster and smoother with lazy-loaded sheets, optimized state updates, and reduced ChatView rebuild and photo-decoding overhead",
+        "IMPROVE: Enhance speaker clarity during video calls",
+        "FIX: Fix call and video issues on BlackBerry Passport and Z30",
+        "FIX: Fix consecutive message grouping failures",
+        "FIX: Prevent Out-Of-Memory (OOM) crashes during message sync"
+      ]
+    },
     {
       "version": "1.7.0",
       "items": [
