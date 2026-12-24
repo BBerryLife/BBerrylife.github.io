@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="/icon.png">
+<title>Hướng Dẫn Đồng Bộ Danh Bạ iCloud Với BlackBerry 10</title>
+<link rel="stylesheet" href="/Pages/src/berrylife.css">
+<script>(function(){try{var t=localStorage.getItem("bl_theme");if(t==="dark"||t==="light"){document.documentElement.className+=" theme-"+t;}}catch(e){}})();</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-brand"><a href="/index.html"><h1>BBerryLife</h1><p class="i18n" data-en="Everything for BlackBerry Users">Mọi Thứ Cho Người Dùng BlackBerry</p></a></div>
+    <div class="header-follow"></div>
+  </div>
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/index.html" class="i18n" data-en="Home">Trang Chủ</a>
+      <a href="/Pages/Category/Tutorials/Tutorials.html" class="i18n" data-en="Guides">Hướng Dẫn</a>
+      <a href="/Pages/Category/Apps/Apps.html" class="i18n" data-en="Apps">Ứng Dụng</a>
+      <a href="/Pages/Category/Games/Games.html" class="i18n" data-en="Games">Games</a>
+      <a href="/Pages/Category/Themes/Themes.html" class="i18n" data-en="Themes">Themes</a>
+      <a href="/Pages/Category/Tips/Tips.html" class="i18n" data-en="Tips &amp; Tricks">Mẹo &amp; Thủ Thuật</a>
+      <a href="/Pages/Blog/Blog.html" class="i18n" data-en="All Posts">Tất Cả Bài Viết</a>
+    </div>
+  </nav>
+</header>
+
+<div class="site-wrapper">
+  <main>
+    <article class="article-wrap">
+
+      <div class="cover-img-wrap" id="coverImgWrap">
+        <img class="cover-img" src="https://raw.githubusercontent.com/BBerryLife/BBerrylife.github.io/main/Media/iCloud/cover.png" alt="Hướng Dẫn Đồng Bộ Danh Bạ iCloud Với BlackBerry 10" onerror="this.style.display='none'">
+      </div>
+
+      <div class="article-header">
+        <div class="article-meta"><span class="tag i18n" data-en="GUIDE">HƯỚNG DẪN</span><span class="tag">BLACKBERRY 10</span></div>
+        <h1 class="i18n" data-en="Guide to Syncing iCloud Contacts with BlackBerry 10">Hướng Dẫn Đồng Bộ Danh Bạ iCloud Với BlackBerry 10</h1>
+        <div class="article-date i18n" data-en="Last updated: 24/12/2026">Cập nhật lần cuối: 24/12/2026</div>
+      </div>
+
+      <div class="article-body">
+
+        <p class="i18n" data-en="This guide makes your iCloud contacts (the iPhone contacts) show up in the <strong>Contacts</strong> app on BlackBerry 10. After that, every 30 minutes the phone asks iCloud for changes. You only do three things: check that your contacts are on iCloud, create a separate password on Apple's site, then type a few fields into the BlackBerry.">Hướng dẫn này giúp danh bạ iCloud (danh bạ của iPhone) hiện trong app <strong>Contacts</strong> của BlackBerry 10. Sau đó cứ 30 phút máy tự hỏi iCloud một lần để lấy phần thay đổi. Bạn chỉ phải làm ba việc: kiểm tra danh bạ đã nằm trên iCloud, tạo một mật khẩu riêng trên trang của Apple, rồi gõ các ô thông tin vào BlackBerry.</p>
+
+<p class="i18n" data-en="Why iCloud and not Google: Google contacts now only allow a newer sign-in method that BlackBerry 10 does not have, so adding a Google account this way always gives an error. iCloud still accepts sign-in with a username and an app-specific password.">Vì sao dùng iCloud mà không dùng Google: danh bạ Google hiện chỉ cho đăng nhập theo kiểu mới mà BlackBerry 10 không có, nên thêm tài khoản Google kiểu này máy luôn báo lỗi. iCloud vẫn nhận kiểu đăng nhập bằng tên và mật khẩu riêng cho ứng dụng.</p>
+
+<div class="i18n note note-success" data-en="<strong>Tested on:</strong> BlackBerry Passport, OS 10.3.3.3216, on 23/12/2026, with almost 2,000 contacts. Other BlackBerry 10 phones (Classic, Q10, Z10, Z30, Leap) have the same setup screen, but the author has not tried each one."><strong>Đã thử trên:</strong> BlackBerry Passport, OS 10.3.3.3216, ngày 23/12/2026, với gần 2.000 người trong danh bạ. Các máy BlackBerry 10 khác (Classic, Q10, Z10, Z30, Leap) có cùng màn hình cài đặt nhưng tác giả chưa thử trên từng máy.</div>
+
+<div class="i18n note note-yellow" data-en="<strong>Not tested:</strong> the author has only checked the direction from iCloud to BlackBerry. The reverse direction (adding or editing a contact on the BlackBerry and checking whether it reaches iCloud) and iCloud calendar (CalDAV) have not been tested. This guide is written for phones without the ChungChi app."><strong>Chưa thử:</strong> tác giả mới kiểm tra chiều từ iCloud về BlackBerry. Chiều ngược lại (thêm hoặc sửa người trên BlackBerry rồi xem có lên iCloud không) và phần lịch iCloud (CalDAV) chưa được kiểm tra. Bản hướng dẫn viết cho máy không cài app ChungChi.</div>
+
+<div class="toc">
+  <div class="toc-title i18n" data-en="&#9656; Contents">&#9656; Nội dung bài viết</div>
+  <ol>
+    <li><a href="#chuan-bi" class="i18n" data-en="What you need">Cần chuẩn bị</a></li>
+    <li><a href="#step1" class="i18n" data-en="Part 1: Check that contacts are on iCloud">Phần 1: Kiểm tra danh bạ đã nằm trên iCloud</a></li>
+    <li><a href="#step2" class="i18n" data-en="Part 2: Create an app-specific password">Phần 2: Tạo mật khẩu dành cho ứng dụng</a></li>
+    <li><a href="#step3" class="i18n" data-en="Part 3: Add the iCloud contacts account on BlackBerry">Phần 3: Thêm tài khoản danh bạ iCloud trên BlackBerry</a></li>
+    <li><a href="#step4" class="i18n" data-en="Part 4: Check that contacts arrived">Phần 4: Kiểm tra danh bạ đã về máy</a></li>
+    <li><a href="#loi" class="i18n" data-en="When the phone shows an error">Khi máy báo lỗi</a></li>
+    <li><a href="#faq" class="i18n" data-en="Frequently asked questions">Vài câu hỏi hay gặp</a></li>
+    <li><a href="#phu-luc" class="i18n" data-en="Appendix: contacts are on Google">Phụ lục: Danh bạ đang nằm ở Google</a></li>
+  </ol>
+</div>
+
+<h2 id="chuan-bi" class="i18n" data-en="What You Need">Cần Chuẩn Bị</h2>
+
+        <ul>
+          <li class="i18n" data-en="An <strong>Apple account</strong> (formerly Apple ID) with two-factor authentication turned on. People who use an iPhone usually already have this.">Một <strong>tài khoản Apple</strong> (trước đây gọi là Apple ID) đã bật xác thực hai yếu tố. Người đang dùng iPhone thường đã có sẵn.</li>
+          <li class="i18n" data-en="Contacts already stored on <strong>iCloud</strong>. Part 1 shows how to check. If your contacts are on Google (Gmail), read the Appendix at the end first.">Danh bạ đã nằm trên <strong>iCloud</strong>. Phần 1 chỉ cách kiểm tra. Nếu danh bạ của bạn đang nằm ở Google (Gmail), xem Phụ lục ở cuối bài trước.</li>
+          <li class="i18n" data-en="A computer or phone with a web browser, to create the password on Apple's site.">Một máy tính hoặc điện thoại có trình duyệt web, để vào trang của Apple tạo mật khẩu.</li>
+          <li class="i18n" data-en="A BlackBerry 10 phone with a connection (Wi-Fi or 4G) and the correct date and time.">Điện thoại BlackBerry 10 đang có mạng (Wi-Fi hoặc 4G), ngày giờ trên máy đúng.</li>
+          <li class="i18n" data-en="About 20 to 30 minutes.">Khoảng 20 đến 30 phút.</li>
+        </ul>
+
+<p class="i18n" data-en="The three things you will type into the BlackBerry:">Ba thứ bạn sẽ gõ vào BlackBerry:</p>
+
+<div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="i18n" data-en="What to type">Thứ cần gõ</th>
+              <th class="i18n" data-en="Where to get it">Lấy ở đâu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="i18n" data-en="Email address of your Apple account">Địa chỉ email của tài khoản Apple</td>
+              <td class="i18n" data-en="The email you use to sign in to iCloud, for example <strong>yourname@gmail.com</strong> or <strong>yourname@icloud.com</strong>">Là email bạn dùng để đăng nhập iCloud, ví dụ <strong>tenban@gmail.com</strong> hoặc <strong>tenban@icloud.com</strong></td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="App-specific password">Mật khẩu dành cho ứng dụng</td>
+              <td class="i18n" data-en="Created in Part 2. 16 letters in 4 groups, like <strong>xxxx-xxxx-xxxx-xxxx</strong>. It is <strong>not</strong> the Apple password you normally use">Tạo ở Phần 2. Gồm 16 chữ cái chia 4 nhóm, dạng <strong>xxxx-xxxx-xxxx-xxxx</strong>. <strong>Không phải</strong> mật khẩu Apple bạn vẫn dùng</td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="Server address">Địa chỉ máy chủ</td>
+              <td class="i18n" data-en="<strong>contacts.icloud.com</strong>"><strong>contacts.icloud.com</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+
+<div class="step-header" id="step1">
+          <div class="step-num">1</div>
+          <h2 class="i18n" data-en="Check That Contacts Are on iCloud (On the iPhone)">Kiểm Tra Danh Bạ Đã Nằm Trên iCloud (Làm Trên iPhone)</h2>
+        </div>
+
+<p class="i18n" data-en="If you do not have an iPhone, just do Step 7 on a computer: go to <strong>icloud.com/contacts</strong>, sign in and look at the list.">Nếu bạn không có iPhone, chỉ cần làm Bước 7 trên máy tính: vào <strong>icloud.com/contacts</strong>, đăng nhập và xem danh sách.</p>
+
+        <ol>
+          <li class="i18n" data-en="On the iPhone, open the <strong>Settings</strong> app (the grey gear icon).">Trên iPhone, mở app <strong>Cài đặt</strong> (biểu tượng bánh răng màu xám).</li>
+          <li class="i18n" data-en="Tap the row with <strong>your name</strong> at the top of the screen.">Chạm vào dòng có <strong>tên của bạn</strong> ở trên cùng màn hình.</li>
+          <li class="i18n" data-en="Tap <strong>iCloud</strong>.">Chạm vào <strong>iCloud</strong>.</li>
+          <li class="i18n" data-en="In the list of apps using iCloud, tap <strong>See All</strong>.">Trong phần liệt kê các ứng dụng dùng iCloud, chạm <strong>Xem tất cả</strong> (máy tiếng Anh: See All).</li>
+          <li class="i18n" data-en="Find <strong>Contacts</strong>. If the switch on the right is green, it is on. If not, tap to turn it on; if asked, choose <strong>Merge</strong>.">Tìm dòng <strong>Danh bạ</strong> (Contacts). Nếu công tắc bên phải màu xanh lá là đã bật. Nếu chưa bật, chạm để bật; nếu máy hỏi thì chọn <strong>Hợp nhất</strong> (Merge).</li>
+          <li class="i18n" data-en="Go back to the first Settings screen. Tap <strong>Apps</strong>, tap <strong>Contacts</strong>, tap <strong>Default Account</strong>, then choose <strong>iCloud</strong>. From now on, new numbers saved on the iPhone go to iCloud. (On older iOS versions, Contacts is directly in Settings, not under Apps.)">Quay lại màn hình Cài đặt đầu tiên. Chạm <strong>Ứng dụng</strong>, chạm <strong>Danh bạ</strong>, chạm <strong>Tài khoản mặc định</strong>, rồi chọn <strong>iCloud</strong>. Từ đây số mới bạn lưu trên iPhone sẽ vào iCloud. (Ở các bản iOS cũ, mục Danh bạ nằm ngay trong Cài đặt, không qua mục Ứng dụng.)</li>
+          <li class="i18n" data-en="Check again in a browser: go to <strong>icloud.com/contacts</strong> and sign in with your Apple account. If your full list of contacts appears, they are on iCloud.">Kiểm tra lại bằng trình duyệt: vào <strong>icloud.com/contacts</strong>, đăng nhập tài khoản Apple. Nếu thấy danh sách người quen hiện ra đầy đủ thì danh bạ đã nằm trên iCloud.</li>
+        </ol>
+
+<div class="i18n note note-yellow" data-en="<strong>Note:</strong> Turning on iCloud Contacts does <strong>not</strong> automatically copy the people stored in your Google (Gmail) account to iCloud. If in Step 7 iCloud is empty or missing many people, your contacts are on Google: follow the Appendix at the end, then come back here."><strong>Lưu ý:</strong> Bật Danh bạ iCloud <strong>không</strong> tự chép những người đang lưu trong tài khoản Google (Gmail) sang iCloud. Nếu ở Bước 7 bạn thấy iCloud trống hoặc thiếu nhiều người, danh bạ của bạn đang nằm ở Google: làm theo Phụ lục ở cuối bài rồi quay lại đây.</div>
+
+<div class="step-header" id="step2">
+          <div class="step-num">2</div>
+          <h2 class="i18n" data-en="Create an App-Specific Password (In a Web Browser)">Tạo Mật Khẩu Dành Cho Ứng Dụng (Làm Trên Trình Duyệt Web)</h2>
+        </div>
+
+<p class="i18n" data-en="BlackBerry cannot use your normal Apple password. Apple lets you create a separate password that is only for one app or one device. This password is shown <strong>only once</strong>, so do Part 2 and Part 3 back to back, with the BlackBerry next to you.">BlackBerry không dùng được mật khẩu Apple thông thường của bạn. Apple cho tạo một mật khẩu riêng, chỉ dùng cho một ứng dụng hay một máy. Mật khẩu này chỉ hiện ra <strong>một lần</strong>, nên hãy làm Phần 2 và Phần 3 liền nhau, có sẵn BlackBerry bên cạnh.</p>
+
+        <ol>
+          <li class="i18n" data-en="Open a browser, type <strong>account.apple.com</strong> and press Enter.">Mở trình duyệt, gõ địa chỉ <strong>account.apple.com</strong> rồi nhấn Enter.</li>
+          <li class="i18n" data-en="Click <strong>Sign In</strong>. Type the email or phone number of your Apple account, continue, then type your Apple password.">Bấm <strong>Sign In</strong> (Đăng nhập). Gõ email hoặc số điện thoại của tài khoản Apple, bấm tiếp, rồi gõ mật khẩu Apple của bạn.</li>
+          <li class="i18n" data-en="Apple sends a 6-digit code to your iPhone (or by message). Type it into the page. If asked whether to trust this browser, choose <strong>Trust</strong>.">Apple gửi một mã 6 chữ số về iPhone (hoặc tin nhắn). Gõ mã đó vào trang. Nếu trang hỏi có tin cậy trình duyệt này không, chọn <strong>Trust</strong> (Tin cậy).</li>
+          <li class="i18n" data-en="Once in the account page, choose <strong>Sign-In and Security</strong>. On a computer, it is in the left column.">Khi đã vào trang tài khoản, chọn mục <strong>Sign-In and Security</strong> (Đăng nhập và Bảo mật). Trên máy tính, mục này nằm ở cột bên trái.</li>
+          <li class="i18n" data-en="Click <strong>App-Specific Passwords</strong>.">Bấm vào ô <strong>App-Specific Passwords</strong> (Mật khẩu dành cho ứng dụng).</li>
+          <li class="i18n" data-en="Click <strong>Generate an app-specific password</strong>. If you created one before, this is the plus (+) button.">Bấm <strong>Generate an app-specific password</strong> (Tạo mật khẩu dành cho ứng dụng). Nếu trước đây bạn đã tạo mật khẩu khác thì ở đây là nút dấu cộng (+).</li>
+          <li class="i18n" data-en="The page asks for a name to remember it by. Type <strong>BlackBerry</strong> and click <strong>Create</strong>. If it asks for your Apple password again, type it and continue.">Trang hỏi tên để ghi nhớ. Gõ <strong>BlackBerry</strong> rồi bấm <strong>Create</strong> (Tạo). Nếu trang hỏi lại mật khẩu Apple thì gõ vào và bấm tiếp.</li>
+          <li class="i18n" data-en="The page shows a password of 16 lowercase letters in 4 groups separated by dashes, like <strong>xxxx-xxxx-xxxx-xxxx</strong>. <strong>Leave this page as it is and do not click Done yet.</strong> Pick up the BlackBerry and go straight to Part 3.">Trang hiện một mật khẩu gồm 16 chữ cái thường, chia 4 nhóm, cách nhau bằng dấu gạch ngang, dạng <strong>xxxx-xxxx-xxxx-xxxx</strong>. <strong>Để nguyên trang này, chưa bấm Done.</strong> Cầm BlackBerry lên và làm ngay Phần 3.</li>
+        </ol>
+
+<div class="i18n note note-yellow" data-en="<strong>Note:</strong> Do not send this password to anyone or paste it into a message. If you close the page before typing it in, create a new password with the same steps; the old one cannot be viewed again."><strong>Lưu ý:</strong> Không gửi mật khẩu này cho ai và không dán vào tin nhắn. Nếu lỡ đóng trang trước khi gõ xong, bạn tạo một mật khẩu mới theo đúng các bước trên; mật khẩu cũ không xem lại được.</div>
+
+<div class="step-header" id="step3">
+          <div class="step-num">3</div>
+          <h2 class="i18n" data-en="Add the iCloud Contacts Account on BlackBerry">Thêm Tài Khoản Danh Bạ iCloud Trên BlackBerry</h2>
+        </div>
+
+<p class="i18n" data-en="The item names below are for a phone set to English. If your phone is set to Vietnamese, the names are the matching translations and may differ slightly.">Tên các mục dưới đây là của máy để tiếng Anh. Nếu máy bạn để tiếng Việt, tên mục là bản dịch tương ứng và có thể hơi khác.</p>
+
+        <ol>
+          <li class="i18n" data-en="On the BlackBerry, open <strong>Settings</strong> (the gear icon). Alternatively, on the home screen swipe down from the top edge and tap <strong>Settings</strong>.">Trên BlackBerry, mở <strong>Settings</strong> (biểu tượng bánh răng). Cách khác: ở màn hình chính, vuốt từ mép trên màn hình xuống rồi chạm <strong>Settings</strong>.</li>
+          <li class="i18n" data-en="In the settings list, tap <strong>Accounts</strong>. The screen shows the accounts already on the phone.">Trong danh sách cài đặt, chạm <strong>Accounts</strong> (Tài khoản). Màn hình hiện các tài khoản đang có trên máy.</li>
+          <li class="i18n" data-en="Tap <strong>Add Account</strong> on the bottom bar.">Chạm <strong>Add Account</strong> ở thanh dưới cùng của màn hình.</li>
+          <li class="i18n" data-en="Scroll to the bottom of the account types and tap <strong>Advanced</strong>.">Kéo xuống cuối danh sách các loại tài khoản, chạm <strong>Advanced</strong> (Nâng cao).</li>
+          <li class="i18n" data-en="In the list that appears (IMAP, POP, CalDAV, CardDAV...), tap <strong>CardDAV</strong>. Make sure it is <strong>CardDAV</strong>, not CalDAV.">Trong danh sách hiện ra (IMAP, POP, CalDAV, CardDAV...), chạm <strong>CardDAV</strong>. Chú ý chọn đúng <strong>CardDAV</strong>, không phải CalDAV.</li>
+          <li class="i18n" data-en="A screen titled <strong>CardDav</strong> appears with empty fields. Fill each field according to the table below.">Màn hình tiêu đề <strong>CardDav</strong> hiện ra với các ô trống. Gõ vào từng ô theo bảng bên dưới.</li>
+        </ol>
+
+<div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="i18n" data-en="Field on the phone">Ô trên máy</th>
+              <th class="i18n" data-en="What to type">Gõ vào</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="i18n" data-en="Description">Description</td>
+              <td class="i18n" data-en="<strong>iCloud</strong> (any name you like, just to recognise it)"><strong>iCloud</strong> (tên gọi tùy bạn, chỉ để dễ nhận ra)</td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="Username">Username</td>
+              <td class="i18n" data-en="The email address of your Apple account, written in full including the part after @. Example: <strong>yourname@gmail.com</strong>">Địa chỉ email của tài khoản Apple, viết đầy đủ cả phần sau dấu @. Ví dụ: <strong>tenban@gmail.com</strong></td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="Email Address">Email Address</td>
+              <td class="i18n" data-en="Type the same email address again">Gõ lại đúng địa chỉ email đó</td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="Password">Password</td>
+              <td class="i18n" data-en="The 16-letter password shown on the Apple page. Type all three dashes, all lowercase">Mật khẩu 16 chữ cái đang hiện trên trang Apple. Gõ cả ba dấu gạch ngang, toàn chữ thường</td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="Server Address">Server Address</td>
+              <td class="i18n" data-en="<strong>contacts.icloud.com</strong>"><strong>contacts.icloud.com</strong></td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="Sync Interval">Sync Interval</td>
+              <td class="i18n" data-en="Leave it at <strong>30 Minutes</strong>">Để nguyên <strong>30 Minutes</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+
+        <ol>
+          <li class="i18n" data-en="Check everything before continuing, because the phone does <strong>not</strong> tell you which field is wrong. <strong>Password</strong>: tap the eye icon on the right of the field to show it, and compare letter by letter with the Apple page. <strong>Server Address</strong>: it must be exactly <strong>contacts.icloud.com</strong>, with no spaces, no <strong>https://</strong> at the start and no extra characters (while testing, the author once typed <strong>contacts.icloude.com</strong> and <strong>contacts.icloud#.com</strong>, and both times the phone showed an error). <strong>Username</strong> and <strong>Email Address</strong>: the exact email address, with nothing missing after the @.">Soát lại trước khi bấm tiếp, vì máy <strong>không</strong> báo cho bạn biết ô nào sai. Ô <strong>Password</strong>: chạm biểu tượng con mắt bên phải ô để hiện mật khẩu, so từng chữ với trang Apple. Ô <strong>Server Address</strong>: phải đúng từng ký tự là <strong>contacts.icloud.com</strong>, không khoảng trắng, không có <strong>https://</strong> ở đầu, không thừa ký tự nào (khi thử, tác giả từng gõ nhầm thành <strong>contacts.icloude.com</strong> và <strong>contacts.icloud#.com</strong>, cả hai lần máy đều báo lỗi). Ô <strong>Username</strong> và <strong>Email Address</strong>: đúng địa chỉ email, không thiếu phần sau dấu @.</li>
+          <li class="i18n" data-en="Tap <strong>Done</strong> in the top right corner. The phone checks for about 10 seconds.">Chạm <strong>Done</strong> ở góc trên bên phải. Máy kiểm tra trong khoảng 10 giây.</li>
+          <li class="i18n" data-en="Check the result. <strong>Success:</strong> no error box appears and a new <strong>iCloud</strong> row is in the Accounts list; go to Part 4. <strong>Failure:</strong> the phone shows an <strong>Accounts</strong> box saying &quot;An unexpected problem occurred. Some features may not be working correctly.&quot; Tap <strong>OK</strong>; the fields you typed are still there. See &quot;When the phone shows an error&quot; below to find the mistake, fix it, then tap <strong>Done</strong> again.">Xem kết quả. <strong>Được:</strong> máy không hiện hộp báo lỗi nào và trong danh sách Accounts có thêm dòng <strong>iCloud</strong>, chuyển sang Phần 4. <strong>Chưa được:</strong> máy hiện hộp <strong>Accounts</strong> với dòng chữ "An unexpected problem occurred. Some features may not be working correctly." Chạm <strong>OK</strong>, các ô đã gõ vẫn còn nguyên. Xem mục "Khi máy báo lỗi" bên dưới để tìm chỗ sai, sửa rồi chạm <strong>Done</strong> lại.</li>
+          <li class="i18n" data-en="Once it works, go back to the Apple page in the browser and click <strong>Done</strong> to close the password.">Khi đã được, quay lại trang Apple trên trình duyệt và bấm <strong>Done</strong> để đóng mật khẩu.</li>
+        </ol>
+
+<div class="step-header" id="step4">
+          <div class="step-num">4</div>
+          <h2 class="i18n" data-en="Check That Contacts Arrived">Kiểm Tra Danh Bạ Đã Về Máy</h2>
+        </div>
+
+        <ol>
+          <li class="i18n" data-en="Keep the phone connected and wait. The first time, the phone has to download all contacts, which takes several minutes; the more contacts, the longer. Use Wi-Fi and plug in the charger.">Để máy nối mạng và chờ. Lần đầu máy phải tải toàn bộ danh bạ nên mất nhiều phút; danh bạ càng đông càng lâu. Nên dùng Wi-Fi và cắm sạc.</li>
+          <li class="i18n" data-en="Open the <strong>Contacts</strong> app on the BlackBerry. You will see the list growing.">Mở app <strong>Contacts</strong> trên BlackBerry. Bạn sẽ thấy danh bạ nhiều dần lên.</li>
+          <li class="i18n" data-en="When the list stops growing, search for two or three people you know are on iCloud.">Khi danh bạ không tăng nữa, tìm thử hai ba người mà bạn biết chắc có trên iCloud.</li>
+        </ol>
+
+<p class="i18n" data-en="From now on, when you add or edit a contact on the iPhone or on the iCloud site, the BlackBerry picks it up at the next check (every 30 minutes by default).">Từ đây, khi bạn thêm hay sửa một người trên iPhone hoặc trên trang iCloud, BlackBerry sẽ nhận được ở lần kiểm tra kế tiếp (mặc định 30 phút một lần).</p>
+
+<div class="i18n note note-yellow" data-en="<strong>Note:</strong> If you previously copied contacts straight into the BlackBerry (for example by importing a .vcf file), some people may appear twice: an old copy on the phone and a new one from iCloud. This guide does not cover cleaning up duplicates."><strong>Lưu ý:</strong> Nếu trước đây bạn đã từng chép danh bạ thẳng vào BlackBerry (ví dụ nhập một tệp .vcf), một số người có thể hiện hai lần: một bản cũ trong máy và một bản mới từ iCloud. Bản hướng dẫn này chưa có phần dọn bản trùng.</div>
+
+<h2 id="loi" class="i18n" data-en="When the Phone Shows &quot;An Unexpected Problem Occurred&quot;">Khi Máy Báo Lỗi "An Unexpected Problem Occurred"</h2>
+
+<p class="i18n" data-en="BlackBerry uses this one sentence for every cause. A wrong password, a wrong server address or no connection all look exactly the same. Check in the order below; the most common cause comes first.">BlackBerry dùng đúng một câu này cho mọi nguyên nhân. Sai mật khẩu, sai địa chỉ máy chủ hay mất mạng đều hiện y như nhau. Hãy kiểm tra lần lượt theo thứ tự dưới đây; nguyên nhân hay gặp nhất xếp trước.</p>
+
+<div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="i18n" data-en="Check">Kiểm tra</th>
+              <th class="i18n" data-en="Fix">Cách sửa</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="i18n" data-en="1. Server Address typed wrongly">1. Ô Server Address gõ sai</td>
+              <td class="i18n" data-en="Clear the field and type <strong>contacts.icloud.com</strong> again. This is the mistake the author hit most often.">Xóa hết ô này và gõ lại <strong>contacts.icloud.com</strong>. Đây là lỗi tác giả gặp nhiều nhất.</td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="2. Wrong password used">2. Dùng nhầm mật khẩu</td>
+              <td class="i18n" data-en="The Password field must be the app-specific password (16 letters, with dashes) from Part 2, not your usual Apple password. Tap the eye icon to check it.">Ô Password phải là mật khẩu dành cho ứng dụng (16 chữ cái, có gạch ngang) tạo ở Phần 2, không phải mật khẩu Apple thường dùng. Chạm biểu tượng con mắt để xem lại.</td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="3. Username incomplete">3. Ô Username thiếu</td>
+              <td class="i18n" data-en="It must be the full email of the Apple account, including the part after @.">Phải là email đầy đủ của tài khoản Apple, có cả phần sau dấu @.</td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="4. No connection">4. Máy không có mạng</td>
+              <td class="i18n" data-en="Open the browser on the BlackBerry and try a web page. If it does not load, fix the connection first.">Mở trình duyệt trên BlackBerry vào thử một trang web. Nếu không vào được thì sửa mạng trước.</td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="5. The network uses a proxy">5. Mạng có đặt proxy</td>
+              <td class="i18n" data-en="Some office Wi-Fi networks use a proxy. While testing, the author found that BlackBerry 10 cannot add a contacts account while the phone goes through a proxy. Switch to home Wi-Fi or 4G and try again.">Một số mạng Wi-Fi cơ quan đặt proxy. Khi thử, tác giả thấy BlackBerry 10 không thêm được tài khoản danh bạ lúc máy đang đi qua một proxy. Đổi sang Wi-Fi ở nhà hoặc 4G rồi thử lại.</td>
+            </tr>
+            <tr>
+              <td class="i18n" data-en="6. The app password was revoked">6. Mật khẩu ứng dụng đã bị hủy</td>
+              <td class="i18n" data-en="If you just changed your Apple password, all old app-specific passwords are revoked. Create a new one following Part 2.">Nếu vừa đổi mật khẩu Apple, mọi mật khẩu ứng dụng cũ đều bị hủy. Tạo mật khẩu mới theo Phần 2.</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+
+<div class="i18n note note-yellow" data-en="<strong>Phones with the ChungChi app:</strong> this guide is written for phones without ChungChi. If your phone has ChungChi installed and its proxy is on, open the app and tap <strong>Tắt proxy trên máy</strong> (turn off the proxy on the phone) before adding the account. While ChungChi's proxy is on, contacts cannot sync."><strong>Máy có cài app ChungChi:</strong> bản hướng dẫn này viết cho máy không cài app ChungChi. Nếu máy bạn có cài ChungChi và đang bật proxy, hãy mở app, bấm <strong>Tắt proxy trên máy</strong> trước khi thêm tài khoản. Khi proxy của ChungChi đang bật thì danh bạ không đồng bộ được.</div>
+
+<h2 id="faq" class="i18n" data-en="Frequently Asked Questions">Vài Câu Hỏi Hay Gặp</h2>
+
+<h3 class="i18n" data-en="What if I change my Apple password?">Tôi đổi mật khẩu Apple thì sao?</h3>
+
+<p class="i18n" data-en="Apple revokes all app-specific passwords when you change the account password, so contacts on the BlackBerry will stop updating. Create a new app-specific password following Part 2, then on the BlackBerry go to <strong>Settings</strong>, <strong>Accounts</strong>, tap the <strong>iCloud</strong> row, type the new password in the <strong>Password</strong> field and tap <strong>Done</strong>. (During testing, the author did not have to do this password fix.)">Apple tự hủy mọi mật khẩu dành cho ứng dụng khi bạn đổi mật khẩu tài khoản, nên danh bạ trên BlackBerry sẽ ngừng cập nhật. Hãy tạo mật khẩu ứng dụng mới theo Phần 2, rồi trên BlackBerry vào <strong>Settings</strong>, <strong>Accounts</strong>, chạm vào dòng <strong>iCloud</strong>, gõ mật khẩu mới vào ô <strong>Password</strong> và chạm <strong>Done</strong>. (Trong lần thử, tác giả chưa phải làm bước sửa mật khẩu này.)</p>
+
+<h3 class="i18n" data-en="What if I lose or sell the BlackBerry?">Tôi mất máy BlackBerry hoặc bán máy thì sao?</h3>
+
+<p class="i18n" data-en="Go back to <strong>account.apple.com</strong>, <strong>Sign-In and Security</strong>, <strong>App-Specific Passwords</strong>, and revoke the password named BlackBerry. From then on the old phone can no longer read iCloud contacts. Your main Apple password is not affected.">Vào lại <strong>account.apple.com</strong>, mục <strong>Sign-In and Security</strong>, <strong>App-Specific Passwords</strong>, và thu hồi mật khẩu tên BlackBerry. Từ lúc đó máy cũ không đọc được danh bạ iCloud nữa. Mật khẩu Apple chính của bạn không bị ảnh hưởng.</p>
+
+<h3 class="i18n" data-en="How many app-specific passwords can one Apple account have?">Một tài khoản Apple tạo được bao nhiêu mật khẩu ứng dụng?</h3>
+
+<p class="i18n" data-en="According to Apple, up to 25 passwords can be active at the same time. Use a separate password for each BlackBerry so each phone can be revoked individually later.">Theo Apple, tối đa 25 mật khẩu đang dùng cùng lúc. Mỗi máy BlackBerry nên dùng một mật khẩu riêng để sau này thu hồi từng máy được.</p>
+
+<h3 class="i18n" data-en="Can iCloud calendars sync this way?">Lịch iCloud có đồng bộ được theo cách này không?</h3>
+
+<p class="i18n" data-en="BlackBerry 10 has a CalDAV item for calendars, right next to CardDAV. The author has not tried calendars, so this guide does not cover them.">BlackBerry 10 có mục CalDAV cho lịch, nằm ngay cạnh CardDAV. Tác giả chưa thử phần lịch nên bản hướng dẫn này không viết về nó.</p>
+
+<h2 id="phu-luc" class="i18n" data-en="Appendix: Contacts Are on Google, Copy Them to iCloud First">Phụ Lục: Danh Bạ Đang Nằm Ở Google, Chép Sang iCloud Trước</h2>
+
+<p class="i18n" data-en="Do this part on a computer. Your contacts on Google stay untouched.">Phần này làm trên máy tính. Danh bạ ở Google vẫn còn nguyên sau khi làm.</p>
+
+<h3 class="i18n" data-en="A. Get the contacts file from Google">A. Lấy tệp danh bạ từ Google</h3>
+
+        <ol>
+          <li class="i18n" data-en="Open a browser and go to <strong>contacts.google.com</strong>. Sign in to the Google account that holds the contacts.">Mở trình duyệt, vào <strong>contacts.google.com</strong>. Đăng nhập đúng tài khoản Google đang chứa danh bạ.</li>
+          <li class="i18n" data-en="Click <strong>Export</strong>. Depending on the time, this button is in the left column, or inside <strong>More actions</strong> at the top right of the list. If you cannot see the left column, click the three-line button at the top left to open it.">Bấm <strong>Xuất</strong> (Export). Tùy thời điểm, nút này nằm ở cột bên trái, hoặc trong nút <strong>Thao tác khác</strong> (More actions) ở phía trên bên phải danh sách. Nếu không thấy cột bên trái, bấm nút ba gạch ở góc trên bên trái để mở ra.</li>
+          <li class="i18n" data-en="In the small box that appears, keep all contacts selected. For the format, choose the line with <strong>vCard</strong> (for iOS Contacts).">Ở hộp nhỏ hiện ra, để nguyên tất cả danh bạ. Ở phần định dạng, chọn dòng có chữ <strong>vCard</strong> (dành cho Danh bạ iOS).</li>
+          <li class="i18n" data-en="Click <strong>Export</strong>. The browser downloads a file named <strong>contacts.vcf</strong>, usually in the Downloads folder.">Bấm <strong>Xuất</strong>. Trình duyệt tải về một tệp tên <strong>contacts.vcf</strong>, thường nằm trong thư mục Downloads.</li>
+        </ol>
+
+<h3 class="i18n" data-en="B. Import the file into iCloud with a Mac (the method that worked for the author)">B. Đưa tệp đó vào iCloud bằng máy Mac (cách tác giả đã làm được)</h3>
+
+<p class="i18n" data-en="The author imported more than 1,700 people into iCloud this way. The Mac must be signed in to the same Apple account with iCloud Contacts turned on.">Tác giả đã đưa hơn 1.700 người vào iCloud bằng cách này. Máy Mac phải đăng nhập cùng tài khoản Apple và đã bật Danh bạ iCloud.</p>
+
+        <ol>
+          <li class="i18n" data-en="Open the <strong>Contacts</strong> app on the Mac.">Mở app <strong>Contacts</strong> (Danh bạ) trên Mac.</li>
+          <li class="i18n" data-en="In the menu bar, click <strong>Contacts</strong>, choose <strong>Settings…</strong>, then the <strong>General</strong> tab. Set <strong>Default Account</strong> to <strong>iCloud</strong>. Close the window.">Trên thanh menu, bấm <strong>Contacts</strong>, chọn <strong>Settings…</strong>, chọn thẻ <strong>General</strong>. Ở dòng <strong>Default Account</strong> chọn <strong>iCloud</strong>. Đóng cửa sổ.</li>
+          <li class="i18n" data-en="If Contacts on the Mac is also connected to the Google account: still in <strong>Settings…</strong>, open the <strong>Accounts</strong> tab, click the Google account and untick the option that enables it, so new people are imported into iCloud. Tick it again when done.">Nếu app Contacts trên Mac cũng đang nối tài khoản Google: vẫn trong <strong>Settings…</strong>, chọn thẻ <strong>Accounts</strong>, bấm vào tài khoản Google và bỏ dấu tích bật tài khoản, để người mới nhập vào đúng iCloud. Nhập xong bạn tích lại.</li>
+          <li class="i18n" data-en="In the menu bar, click <strong>File</strong>, choose <strong>Import…</strong>. Select <strong>contacts.vcf</strong> in the Downloads folder and click <strong>Open</strong>.">Trên thanh menu, bấm <strong>File</strong>, chọn <strong>Import…</strong>. Chọn tệp <strong>contacts.vcf</strong> trong thư mục Downloads, bấm <strong>Open</strong>.</li>
+          <li class="i18n" data-en="The app asks if you are sure you want to import. If iCloud already has people with the same name, this box shows the number of duplicate cards and a <strong>Review Duplicates…</strong> button. Click it to look.">App hỏi có chắc muốn nhập không. Nếu trong iCloud đã có sẵn người trùng tên, hộp này ghi số thẻ trùng và có nút <strong>Review Duplicates…</strong>. Bấm nút đó để xem.</li>
+          <li class="i18n" data-en="On the duplicates screen, <strong>tick Apply to All first</strong>, then choose what to do: <strong>Keep Both</strong> keeps both cards; <strong>Update</strong> merges into the old card. Choose <strong>Keep Both</strong> if you are afraid of losing numbers, because <strong>Update</strong> may replace an old phone number of the same type with the new one.">Ở màn hình xem thẻ trùng, <strong>đánh dấu ô Apply to All trước</strong>, rồi mới chọn cách xử lý: <strong>Keep Both</strong> là giữ cả hai thẻ; <strong>Update</strong> là gộp vào thẻ cũ. Chọn <strong>Keep Both</strong> nếu bạn sợ mất số, vì <strong>Update</strong> có thể thay số điện thoại cũ cùng loại bằng số mới.</li>
+          <li class="i18n" data-en="Click <strong>Import</strong>. Wait a few minutes, then go to <strong>icloud.com/contacts</strong> to see whether all contacts arrived.">Bấm <strong>Import</strong>. Chờ vài phút rồi vào <strong>icloud.com/contacts</strong> xem danh bạ đã lên đủ chưa.</li>
+        </ol>
+
+<div class="i18n note note-yellow" data-en="<strong>Note:</strong> The number of duplicate cards shown in the dialog at Step 5 can be much larger than the real number. When the author did this, the box said every card was a duplicate, but clicking <strong>Review Duplicates…</strong> showed only a few cards that really had the same name."><strong>Lưu ý:</strong> Con số thẻ trùng mà hộp thoại ở Bước 5 ghi có thể lớn hơn thực tế rất nhiều. Khi tác giả làm, hộp ghi toàn bộ thẻ là trùng, nhưng bấm <strong>Review Duplicates…</strong> thì chỉ có vài thẻ trùng tên thật.</div>
+
+<h3 class="i18n" data-en="C. Import the file with the iCloud website (does not work for large files)">C. Đưa tệp đó vào iCloud bằng trang web (chưa chạy được với tệp lớn)</h3>
+
+        <ol>
+          <li class="i18n" data-en="Go to <strong>icloud.com/contacts</strong> and sign in with your Apple account.">Vào <strong>icloud.com/contacts</strong>, đăng nhập tài khoản Apple.</li>
+          <li class="i18n" data-en="Click the plus (+) button at the top right and choose <strong>Import vCard</strong>.">Bấm nút dấu cộng (+) ở phía trên bên phải, chọn <strong>Import vCard</strong>.</li>
+          <li class="i18n" data-en="Choose <strong>contacts.vcf</strong> and click <strong>Open</strong>.">Chọn tệp <strong>contacts.vcf</strong>, bấm <strong>Open</strong>.</li>
+        </ol>
+
+<div class="i18n note note-red" data-en="<strong>Does not work yet:</strong> when the author tried this with a file of more than 2,000 people, the site said &quot;Could Not Import Some Contacts&quot; and added nobody. So if you have a Mac, use method B. Method C may work with a small file; the author has not checked."><strong>Chưa chạy được:</strong> khi tác giả thử cách này với tệp hơn 2.000 người, trang báo "Could Not Import Some Contacts" và không thêm được ai. Vì vậy nếu có máy Mac, hãy dùng cách ở mục B. Cách C có thể chạy với tệp nhỏ, tác giả chưa kiểm tra.</div>
+
+<h3 class="i18n" data-en="D. Things to know before importing">D. Việc nên biết trước khi nhập</h3>
+
+        <ul>
+          <li class="i18n" data-en="If iCloud already has some of these people, importing the whole file will make them appear twice. On a Mac, use the <strong>Review Duplicates…</strong> button from method B to handle cards with the same name.">Nếu iCloud đã có sẵn một phần những người này, nhập cả tệp sẽ làm họ hiện hai lần. Trên Mac, hãy dùng nút <strong>Review Duplicates…</strong> ở mục B để xử lý những thẻ trùng tên.</li>
+          <li class="i18n" data-en="Once iCloud has all your contacts, turn off Google contacts on the iPhone so each person has only one copy: <strong>Settings</strong>, <strong>Apps</strong>, <strong>Contacts</strong>, <strong>Contacts Accounts</strong>, tap the Gmail account, turn off <strong>Contacts</strong>, choose to delete from the iPhone. This only removes the copy on the iPhone; the contacts in Google remain.">Sau khi iCloud đã đủ danh bạ, trên iPhone nên tắt danh bạ Google để mỗi người chỉ còn một bản: <strong>Cài đặt</strong>, <strong>Ứng dụng</strong>, <strong>Danh bạ</strong>, <strong>Tài khoản danh bạ</strong>, chạm tài khoản Gmail, tắt <strong>Danh bạ</strong>, chọn xóa khỏi iPhone. Thao tác này chỉ bỏ bản chép trên iPhone; danh bạ trong Google vẫn còn.</li>
+          <li class="i18n" data-en="After finishing the Appendix, go back to Part 1 to check, then continue with Part 2.">Làm xong Phụ lục, quay lại Phần 1 để kiểm tra rồi làm tiếp Phần 2.</li>
+        </ul>
+
+<h2 id="tham-khao" class="i18n" data-en="References">Tài Liệu Tham Khảo</h2>
+
+        <ul>
+          <li class="i18n" data-en="Apple: Sign in to apps with your Apple Account using app-specific passwords – <a href=&quot;https://support.apple.com/vi-vn/102654&quot; target=&quot;_blank&quot;>support.apple.com/vi-vn/102654</a>">Apple: Đăng nhập vào ứng dụng bằng Tài khoản Apple thông qua mật khẩu dành cho ứng dụng – <a href="https://support.apple.com/vi-vn/102654" target="_blank">support.apple.com/vi-vn/102654</a></li>
+          <li class="i18n" data-en="Apple: Import, export or print contacts on iCloud.com – <a href=&quot;https://support.apple.com/guide/icloud/mmfba748b2&quot; target=&quot;_blank&quot;>support.apple.com/guide/icloud/mmfba748b2</a>">Apple: Nhập, xuất hoặc in danh bạ trên iCloud.com – <a href="https://support.apple.com/guide/icloud/mmfba748b2" target="_blank">support.apple.com/guide/icloud/mmfba748b2</a></li>
+          <li class="i18n" data-en="Apple: Manage and delete contacts on iPhone or iPad – <a href=&quot;https://support.apple.com/vi-vn/111793&quot; target=&quot;_blank&quot;>support.apple.com/vi-vn/111793</a>">Apple: Quản lý và xóa danh bạ trên iPhone hoặc iPad – <a href="https://support.apple.com/vi-vn/111793" target="_blank">support.apple.com/vi-vn/111793</a></li>
+          <li class="i18n" data-en="Google: Export, back up or restore contacts – <a href=&quot;https://support.google.com/contacts/answer/7199294&quot; target=&quot;_blank&quot;>support.google.com/contacts/answer/7199294</a>">Google: Xuất, sao lưu hoặc khôi phục danh bạ – <a href="https://support.google.com/contacts/answer/7199294" target="_blank">support.google.com/contacts/answer/7199294</a></li>
+        </ul>
+
+        <div class="source-box">
+          <p><strong class="i18n" data-en="Author:">Tác giả:</strong> VinhPassport</p>
+          <p class="i18n-datefmt"><span class="i18n" data-en="Published on: ">Đăng ngày: </span>24 tháng 12 năm 2026</p>
+        </div>
+
+      </div>
+
+      <div class="article-footer">
+        <a href="/index.html" class="btn-outline i18n" data-en="← Back to Home">← Về Trang Chủ</a>
+        <a href="/Pages/Blog/Blog.html" class="btn-solid i18n" data-en="View More Posts →">Xem Thêm Bài Viết →</a>
+      </div>
+
+    </article>
+  </main>
+
+  <aside class="sidebar">
+<style>
+.follow-box { margin-bottom: 22px; }
+</style>
+<div class="sidebar-sticky">
+  <div class="follow-box">
+    <h3 class="i18n" data-en="Follow Us">Theo Dõi Chúng Tôi</h3>
+    <p class="i18n" data-en="Get the latest BlackBerry news on Facebook">Cập nhật tin tức mới nhất về BlackBerry trên Facebook</p>
+    <a href="https://www.facebook.com/BBerryLife/" target="_blank" class="i18n" data-en="Follow Facebook">Theo Dõi Facebook</a>
+  </div>
+  <div class="follow-box follow-box-archive">
+    <h3 class="i18n" data-en="Archive">Kho Lưu Trữ</h3>
+    <p class="i18n" data-en="Download ROMs, autoloaders and BB10 resources from our archive">Tải xuống ROM, autoloader và tài nguyên BB10 từ archive của chúng tôi</p>
+    <a href="https://drive.google.com/drive/folders/1AeaAt9HJ3sx7v6BJJJf3LbTybAUMaAAp?usp=drive_link" target="_blank" class="i18n" data-en="Go to Archive">Truy Cập Archive</a>
+  </div>
+  <div class="sidebar-box">
+    <h3 class="sidebar-title i18n" data-en="Categories">Danh Mục</h3>
+    <div class="cat-group">
+      <div class="cat-group-label i18n" data-en="Operating System">Hệ Điều Hành</div>
+      <div class="cat-links">
+        <a href="/Pages/Category/BlackBerry%2010/BlackBerry-10.html" style="border:2px solid #000">BlackBerry 10</a>
+        <a href="/Pages/Category/BlackBerry%207.1/BlackBerry-7-1.html" style="border:2px solid #000">BlackBerry 7.1</a>
+        <a href="/Pages/Category/BlackBerry%206/BlackBerry-6.html" style="border:2px solid #000">BlackBerry 6</a>
+      </div>
+    </div>
+  </div>
+  <div class="follow-box follow-box-bbworld" style="margin-top:22px">
+    <h3 class="i18n" data-en="BlackBerry World">BlackBerry World</h3>
+    <p class="i18n" data-en="Apps for BlackBerry 10 — the original app store, restored by myblackberry.ru">Apps for BlackBerry 10 — kho ứng dụng gốc được myblackberry.ru khôi phục</p>
+    <a href="https://myblackberry.ru/blackberry-world/" target="_blank" rel="noopener" class="i18n" data-en="Go to BlackBerry World">Truy Cập BlackBerry World</a>
+  </div>
+</div>
+</aside>
+
+</div>
+
+<script src="/Pages/src/berrylife.js"></script>
+</body>
+</html>

@@ -15,9 +15,16 @@
 
 * { -webkit-box-sizing: border-box; box-sizing: border-box; margin: 0; padding: 0; }
 
+/* Slate Pro của BlackBerry 10. Font thương mại nên không nhúng file vào site,
+   chỉ dùng bản đã cài sẵn trên máy người xem. Chữ thường hiển thị bằng nét Light. */
+@font-face { font-family: 'BB10 Slate'; font-weight: normal; font-style: normal; src: local('Slate Pro Light'), local('SlatePro-Light'); }
+@font-face { font-family: 'BB10 Slate'; font-weight: 300; font-style: normal; src: local('Slate Pro Light'), local('SlatePro-Light'); }
+@font-face { font-family: 'BB10 Slate'; font-weight: bold; font-style: normal; src: local('Slate Pro Bold'), local('SlatePro-Bold'); }
+
 html { background: #ffffff; }
 body {
-  font-family: 'Segoe UI Variable', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: 'BB10 Slate', 'Slate Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI Variable', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 300;
   background: #ffffff;
   color: #000000;
   line-height: 1.5;
