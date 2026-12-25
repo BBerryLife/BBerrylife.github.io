@@ -1,7 +1,28 @@
 {
-  "latestVersion": "1.7.2.0",
-  "downloadUrl": "https://github.com/BBerryLife/Zalo10/releases/download/1.7.2.0/Zalo10-1_7_2_0.bar",
+  "latestVersion": "1.7.3.0",
+  "downloadUrl": "https://github.com/BBerryLife/Zalo10/releases/download/1.7.3.0/Zalo10-1_7_3_0.bar",
   "changelog": [
+    {
+      "version": "1.7.3",
+      "items": [
+        "NEW: Add a Latest messages button that jumps to the newest message when you have scrolled 10 or more messages up",
+        "NEW: Add T (top / oldest) and B (bottom / newest) keyboard shortcuts in chats, Chats, Contacts, Groups, Feeds, Invites and Sticker Shop",
+        "NEW: Flash the red LED for new messages while the app is in the background, following the system notification settings",
+        "NEW: Add Speaker on Answer (Settings > General, off by default): turn the loudspeaker on as soon as an accepted call connects",
+        "NEW: Add one-time hints for chat bubbles, Feeds and polls; the start-up guide is shown once again after updating",
+        "IMPROVE: On physical-keyboard devices, opening a chat no longer focuses the input bar, so the keyboard scrolls messages right away",
+        "IMPROVE: On BlackBerry Passport, swipe on the touch keyboard to scroll messages while typing",
+        "IMPROVE: Pictures you only view are no longer left in downloads unless you Save or Download them",
+        "IMPROVE: Group Board entries are shown as cards, and tapping a poll question opens voting",
+        "IMPROVE: Better alignment in the Chats list and updated translations",
+        "FIX: Fix received videos not being recognised or downloadable",
+        "FIX: Fix photos, videos and files from Zalo media servers failing to load on BB10's old TLS stack; large downloads are streamed to disk",
+        "FIX: Fix raw data showing in the Chats list or Hub for unsupported media types",
+        "FIX: Fix the Hub / app icon new mark staying after messages were read in the app",
+        "FIX: Fix the Pinboard bar not returning after being turned back on",
+        "FIX: Fix Group Board loading before its service was ready"
+      ]
+    },
     {
       "version": "1.7.2",
       "items": [
