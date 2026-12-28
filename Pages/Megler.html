@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="/icon.png">
+<title>Megler — Chạy ứng dụng Android 9 trên BlackBerry 10</title>
+<link rel="stylesheet" href="/Pages/src/berrylife.css">
+<script>(function(){try{var t=localStorage.getItem("bl_theme");if(t==="dark"||t==="light"){document.documentElement.className+=" theme-"+t;}}catch(e){}})();</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-brand"><a href="/index.html"><h1>BBerryLife</h1><p>Everything for BlackBerry Users</p></a></div>
+    <div class="header-follow"></div>
+  </div>
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/index.html" class="i18n" data-en="Home">Trang Chủ</a>
+      <a href="/Pages/Category/Tutorials/Tutorials.html" class="i18n" data-en="Guides">Hướng Dẫn</a>
+      <a href="/Pages/Category/Apps/Apps.html" class="i18n" data-en="Apps">Ứng Dụng</a>
+      <a href="/Pages/Category/Games/Games.html" class="i18n" data-en="Games">Games</a>
+      <a href="/Pages/Category/Themes/Themes.html" class="i18n" data-en="Themes">Themes</a>
+      <a href="/Pages/Category/Tips/Tips.html" class="i18n" data-en="Tips &amp; Tricks">Mẹo &amp; Thủ Thuật</a>
+      <a href="/Pages/Blog/Blog.html" class="i18n" data-en="All Posts">Tất Cả Bài Viết</a>
+    </div>
+  </nav>
+</header>
+
+<div class="site-wrapper">
+  <main>
+    <article class="article-wrap">
+
+      <div class="cover-img-wrap" id="coverImgWrap">
+        <img class="cover-img" src="https://raw.githubusercontent.com/BBerryLife/BBerrylife.github.io/main/Media/Megler/cover.png" alt="Megler Cover">
+      </div>
+
+      <div class="article-header">
+        <div class="article-meta">
+          <span class="tag i18n" data-en="APP">ỨNG DỤNG</span>
+          <span class="tag">BLACKBERRY 10</span>
+          <span class="tag">ANDROID</span>
+        </div>
+        <h1 class="i18n" data-en="Megler — Run Android 9 Apps on BlackBerry 10">Megler — Chạy ứng dụng Android 9 trên BlackBerry 10</h1>
+        <div class="article-date">Cập nhật lần cuối: 30/12/2026</div>
+      </div>
+
+      <div class="article-body">
+
+<div class="note note-yellow i18n" data-en="&lt;strong&gt;Note:&lt;/strong&gt; This is an unsigned app, so your BlackBerry 10 device &lt;strong&gt;must be rooted&lt;/strong&gt;. The pre-rooted ROM can be downloaded &lt;a href=&quot;https://bberrylife.github.io/Pages/Preroot-Autoloaders.html&quot;&gt;&lt;strong&gt;here&lt;/strong&gt;&lt;/a&gt;.">
+  <strong>Lưu ý:</strong> Đây là ứng dụng unsigned, thiết bị BlackBerry 10 của bạn <strong>bắt buộc phải được root</strong>. ROM root sẵn tải tại <a href="https://bberrylife.github.io/Pages/Preroot-Autoloaders.html"><strong>đây</strong></a>.
+</div>
+
+<h2 id="gioi-thieu" class="i18n" data-en="What is Megler?">Megler là gì?</h2>
+
+<p class="i18n" data-en="Megler is open-source software that runs Android apps on BlackBerry 10 without BlackBerry's own Android 4.3 runtime. It runs &lt;strong&gt;Android 9&lt;/strong&gt;'s ART and libraries inside an ordinary BlackBerry process, and every installed APK becomes its own app on the home screen.">Megler là phần mềm mã nguồn mở giúp chạy ứng dụng Android trên BlackBerry 10 mà không dùng Android Runtime 4.3 của BlackBerry. Megler đưa ART và thư viện của <strong>Android 9</strong> vào một tiến trình BlackBerry bình thường; mỗi APK cài vào trở thành một ứng dụng riêng trên màn hình chính.</p>
+
+<p class="i18n" data-en="Megler shares its core with Megler for Windows 10 Mobile. It currently has &lt;strong&gt;two builds developed in parallel&lt;/strong&gt;: the original by Computershik73 and a fork by vietsman. Both are test builds.">Lõi của Megler dùng chung với dự án Megler for Windows 10 Mobile. Hiện dự án có <strong>hai bản được phát triển song song</strong>: bản gốc của Computershik73 và bản fork của vietsman. Cả hai đều là bản thử nghiệm.</p>
+
+<h2 id="tai-xuong" class="i18n" data-en="Download">Tải xuống</h2>
+
+<p class="i18n" data-en="Pick one of the two builds. Each button opens the latest release on GitHub; download the &lt;code&gt;.bar&lt;/code&gt; file under &lt;strong&gt;Assets&lt;/strong&gt;.">Chọn một trong hai bản. Nút bên dưới mở trang phát hành mới nhất trên GitHub, tại đó bạn tải file <code>.bar</code> trong mục <strong>Assets</strong>.</p>
+
+<a class="btn-inline btn-primary i18n" href="https://github.com/Computershik73/megler-bb10/releases/latest" target="_blank" data-en="Computershik73: latest release">Computershik73: tải bản mới nhất</a>
+<a class="btn-inline btn-primary i18n" href="https://github.com/vietsman/megler-bb10/releases/latest" target="_blank" data-en="vietsman: latest release">vietsman: tải bản mới nhất</a>
+
+<div class="toc">
+  <div class="toc-title i18n" data-en="&#9656; Contents">&#9656; Nội dung bài viết</div>
+  <ol>
+    <li><a href="#gioi-thieu" class="i18n" data-en="What is Megler?">Megler là gì?</a></li>
+    <li><a href="#tai-xuong" class="i18n" data-en="Download">Tải xuống</a></li>
+    <li><a href="#tinh-nang" class="i18n" data-en="Features">Tính năng</a></li>
+    <li><a href="#yeu-cau" class="i18n" data-en="Requirements">Yêu cầu</a></li>
+    <li><a href="#cai-dat" class="i18n" data-en="Installation">Cách cài đặt</a></li>
+    <li><a href="#luu-y" class="i18n" data-en="Notes">Lưu ý</a></li>
+  </ol>
+</div>
+
+<h2 id="tinh-nang" class="i18n" data-en="Features">Tính năng</h2>
+
+<ul>
+  <li class="i18n" data-en="Installs &lt;code&gt;APK&lt;/code&gt;, &lt;code&gt;XAPK&lt;/code&gt;, &lt;code&gt;APKS&lt;/code&gt; and &lt;code&gt;APKM&lt;/code&gt; files; each app gets its own icon.">Cài file <code>APK</code>, <code>XAPK</code>, <code>APKS</code>, <code>APKM</code>; mỗi ứng dụng có biểu tượng riêng.</li>
+  <li class="i18n" data-en="Notifications appear in the BlackBerry Hub; the BlackBerry keyboard, file picker and camera work.">Thông báo hiện trong BlackBerry Hub, dùng được bàn phím, trình chọn file và camera của máy.</li>
+  <li class="i18n" data-en="Plays sound in the background and supports Chromium's WebView.">Phát âm thanh khi chạy nền, hỗ trợ WebView của Chromium.</li>
+  <li class="i18n" data-en="Installs app and game data (OBB, Android/data) from a ZIP file.">Cài được dữ liệu ứng dụng/game (OBB, Android/data) từ file ZIP.</li>
+  <li class="i18n" data-en="Offers new Megler versions by itself.">Tự thông báo và cài bản cập nhật Megler mới.</li>
+  <li class="i18n" data-en="Tried by the author on a Leap: Google Play (signed in), TikTok Lite (25–30 fps), AIDA64, Google Calculator, Android Settings.">Tác giả đã thử trên Leap: Google Play (đăng nhập được), TikTok Lite (25–30 khung hình/giây), AIDA64, Máy tính của Google, Cài đặt của Android.</li>
+  <li class="i18n" data-en="Apps can record sound and video, see the memory card and use the flashlight.">Ghi âm, quay phim trong ứng dụng; thấy được thẻ nhớ; đèn flash.</li>
+    <li class="i18n" data-en="On the Classic the trackpad works as arrow keys and the BlackBerry key is Menu.">Trên Classic, trackpad hoạt động như phím mũi tên, phím BlackBerry là phím Menu.</li>
+</ul>
+
+<h2 id="yeu-cau" class="i18n" data-en="Requirements">Yêu cầu</h2>
+
+<ul>
+  <li class="i18n" data-en="A rooted BlackBerry 10 phone. The author tested on OS 10.3.3.3216 rooted with AutoRoot.">BlackBerry 10 đã root. Tác giả thử trên OS 10.3.3.3216 root bằng AutoRoot.</li>
+  <li class="i18n" data-en="At least 2.5 GB of free space.">Còn trống ít nhất 2,5 GB.</li>
+  <li class="i18n" data-en="2 GB of RAM; with less, big apps will not run.">Nên có RAM 2 GB; máy ít hơn sẽ không chạy được ứng dụng lớn.</li>
+  <li class="i18n" data-en="Runs on the &lt;strong&gt;BlackBerry Leap&lt;/strong&gt;, &lt;strong&gt;Classic&lt;/strong&gt; and &lt;strong&gt;Passport&lt;/strong&gt;. Z10, Z30, Q5 and Q10 are untested.">Đã chạy trên <strong>BlackBerry Leap</strong>, <strong>Classic</strong> và <strong>Passport</strong>. Z10, Z30, Q5 và Q10 chưa được thử.</li>
+</ul>
+
+<h2 id="cai-dat" class="i18n" data-en="Installation">Cách cài đặt</h2>
+
+<p class="i18n" data-en="Computershik73&#x27;s build also offers a ZIP kit that needs a Windows PC, SSH and the root key. This article takes the simpler way: install the &lt;code&gt;.bar&lt;/code&gt; like any other unsigned app.">Bản của Computershik73 còn có bộ cài bằng file ZIP cần máy tính Windows, SSH và khóa root. Bài này dùng cách đơn giản hơn: cài thẳng file <code>.bar</code> như mọi ứng dụng unsigned khác.</p>
+
+<ol>
+  <li class="i18n" data-en="Download the latest &lt;code&gt;.bar&lt;/code&gt; of the build you chose and copy it to the phone (if downloaded on a computer).">Tải file <code>.bar</code> mới nhất của bản bạn chọn và chép vào máy (nếu tải bằng máy tính).</li>
+  <li class="i18n" data-en="Install it on the rooted phone following the &lt;a href=&quot;/Pages/Unsigned-Bars.html&quot;&gt;unsigned bar guide&lt;/a&gt;.">Cài file trên máy đã root theo hướng dẫn <a href="/Pages/Unsigned-Bars.html">cài Unsigned Bar</a>.</li>
+  <li class="i18n" data-en="Open Megler and &lt;strong&gt;allow all&lt;/strong&gt; the permissions it asks for.">Mở Megler, <strong>cho phép tất cả</strong> quyền khi máy hỏi.</li>
+  <li class="i18n" data-en="On first start, wait a few minutes while it unpacks Android's files.">Lần mở đầu chờ vài phút để Megler giải nén các file Android.</li>
+  <li class="i18n" data-en="Choose &lt;strong&gt;Install APK&lt;/strong&gt;, or open an APK with Megler from the file manager.">Chọn <strong>Install APK</strong> để cài ứng dụng, hoặc mở file APK từ trình quản lý file bằng Megler.</li>
+  <li class="i18n" data-en="Each app is compiled in the background, about a minute each, while no app is open.">Mỗi ứng dụng được biên dịch nền khoảng một phút khi không có ứng dụng nào đang mở.</li>
+</ol>
+
+<h2 id="luu-y" class="i18n" data-en="Notes">Lưu ý</h2>
+
+<ul>
+  <li class="i18n" data-en="The package includes Google Play Store, Google Play services and microG. When asked, choose &lt;strong&gt;Install Google Play&lt;/strong&gt; and sign in, or &lt;strong&gt;Use microG&lt;/strong&gt; to save memory; change it in Settings &amp;gt; Google Services.">Gói cài có sẵn Google Play Store, Google Play services và microG. Ở lần mở, chọn <strong>Install Google Play</strong> để dùng và đăng nhập Google, hoặc <strong>Use microG</strong> cho nhẹ bộ nhớ; đổi lại tại Settings &gt; Google Services.</li>
+  <li class="i18n" data-en="This is a test build; use it at your own risk. Report problems in the project's Issues.">Đây là bản thử nghiệm, bạn tự chịu rủi ro. Gặp lỗi có thể báo tại mục Issues của dự án.</li>
+  <li class="i18n" data-en="To remove: delete the apps Megler made and Megler itself, then the &lt;code&gt;misc/megler&lt;/code&gt; folder.">Để gỡ: xóa các ứng dụng do Megler tạo và Megler, sau đó xóa thư mục <code>misc/megler</code>.</li>
+</ul>
+
+      </div>
+
+<div class="source-box">
+<p><strong class="i18n" data-en="Author:">Tác giả:</strong> Computershik (<a href="https://t.me/cmplog" target="_blank">Telegram @cmplog</a>, <a href="https://4pda.to/forum/index.php?showuser=4458524" target="_blank">4PDA</a>)</p>
+<p><span class="i18n" data-en="Contributors:">Đóng góp:</span> <a href="https://github.com/vietsman" target="_blank">vietsman</a> (Classic), <a href="https://github.com/mishoang" target="_blank">mishoang</a> (Passport)</p>
+<p><strong class="i18n" data-en="Source:">Nguồn:</strong> <a href="https://github.com/Computershik73/megler-bb10" target="_blank">Computershik73/megler-bb10</a>, <a href="https://github.com/vietsman/megler-bb10" target="_blank">vietsman/megler-bb10</a> (GPL-3.0)</p>
+<p class="i18n-datefmt"><span class="i18n" data-en="Published on: ">Đăng ngày: </span>28 tháng 12 năm 2026</p>
+</div>
+<div class="article-footer">
+        <a href="/index.html" class="btn-outline">&#8592; Về Trang Chủ</a>
+        <a href="/Pages/Blog/Blog.html" class="btn-solid">Xem Thêm Bài Viết &#8594;</a>
+      </div>
+
+    </article>
+  </main>
+
+  <aside class="sidebar">
+<style>
+.follow-box { margin-bottom: 22px; }
+</style>
+<div class="sidebar-sticky">
+  <div class="follow-box">
+    <h3 class="i18n" data-en="Follow Us">Theo Dõi Chúng Tôi</h3>
+    <p class="i18n" data-en="Get the latest BlackBerry news on Facebook">Cập nhật tin tức mới nhất về BlackBerry trên Facebook</p>
+    <a href="https://www.facebook.com/BBerryLife/" target="_blank" class="i18n" data-en="Follow Facebook">Theo Dõi Facebook</a>
+  </div>
+  <div class="follow-box follow-box-archive">
+    <h3 class="i18n" data-en="Archive">Kho Lưu Trữ</h3>
+    <p class="i18n" data-en="Download ROMs, autoloaders and BB10 resources from our archive">Tải xuống ROM, autoloader và tài nguyên BB10 từ archive của chúng tôi</p>
+    <a href="https://drive.google.com/drive/folders/1AeaAt9HJ3sx7v6BJJJf3LbTybAUMaAAp?usp=drive_link" target="_blank" class="i18n" data-en="Go to Archive">Truy Cập Archive</a>
+  </div>
+  <div class="sidebar-box">
+    <h3 class="sidebar-title i18n" data-en="Categories">Danh Mục</h3>
+    <div class="cat-group">
+      <div class="cat-group-label i18n" data-en="Operating System">Hệ Điều Hành</div>
+      <div class="cat-links">
+        <a href="/Pages/Category/BlackBerry%2010/BlackBerry-10.html" style="border:2px solid #000">BlackBerry 10</a>
+        <a href="/Pages/Category/BlackBerry%207.1/BlackBerry-7-1.html" style="border:2px solid #000">BlackBerry 7.1</a>
+        <a href="/Pages/Category/BlackBerry%206/BlackBerry-6.html" style="border:2px solid #000">BlackBerry 6</a>
+      </div>
+    </div>
+  </div>
+  <div class="follow-box follow-box-bbworld" style="margin-top:22px">
+    <h3 class="i18n" data-en="BlackBerry World">BlackBerry World</h3>
+    <p class="i18n" data-en="Apps for BlackBerry 10 — the original app store, restored by myblackberry.ru">Apps for BlackBerry 10 — kho ứng dụng gốc được myblackberry.ru khôi phục</p>
+    <a href="https://myblackberry.ru/blackberry-world/" target="_blank" rel="noopener" class="i18n" data-en="Go to BlackBerry World">Truy Cập BlackBerry World</a>
+  </div>
+</div>
+</aside>
+
+</div>
+
+<script src="/Pages/src/berrylife.js"></script>
+</body>
+</html>
