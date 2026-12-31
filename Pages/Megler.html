@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" href="/icon.png">
-<title>Megler — Chạy ứng dụng Android 9 trên BlackBerry 10</title>
+<title>Megler — Chạy ứng dụng Android 14 trên BlackBerry 10</title>
 <link rel="stylesheet" href="/Pages/src/berrylife.css">
 <script>(function(){try{var t=localStorage.getItem("bl_theme");if(t==="dark"||t==="light"){document.documentElement.className+=" theme-"+t;}}catch(e){}})();</script>
 </head>
@@ -43,8 +43,8 @@
           <span class="tag">BLACKBERRY 10</span>
           <span class="tag">ANDROID</span>
         </div>
-        <h1 class="i18n" data-en="Megler — Run Android 9 Apps on BlackBerry 10">Megler — Chạy ứng dụng Android 9 trên BlackBerry 10</h1>
-        <div class="article-date">Cập nhật lần cuối: 30/12/2026</div>
+        <h1 class="i18n" data-en="Megler — Run Android 14 Apps on BlackBerry 10">Megler — Chạy ứng dụng Android 14 trên BlackBerry 10</h1>
+        <div class="article-date">Cập nhật lần cuối: 02/01/2027</div>
       </div>
 
       <div class="article-body">
@@ -55,16 +55,15 @@
 
 <h2 id="gioi-thieu" class="i18n" data-en="What is Megler?">Megler là gì?</h2>
 
-<p class="i18n" data-en="Megler is open-source software that runs Android apps on BlackBerry 10 without BlackBerry's own Android 4.3 runtime. It runs &lt;strong&gt;Android 9&lt;/strong&gt;'s ART and libraries inside an ordinary BlackBerry process, and every installed APK becomes its own app on the home screen.">Megler là phần mềm mã nguồn mở giúp chạy ứng dụng Android trên BlackBerry 10 mà không dùng Android Runtime 4.3 của BlackBerry. Megler đưa ART và thư viện của <strong>Android 9</strong> vào một tiến trình BlackBerry bình thường; mỗi APK cài vào trở thành một ứng dụng riêng trên màn hình chính.</p>
+<p class="i18n" data-en="Megler is open-source software that runs Android apps on BlackBerry 10 without BlackBerry's own Android 4.3 runtime. Apps see it as &lt;strong&gt;Android 14&lt;/strong&gt; (API 34), and every installed APK becomes its own app on the home screen.">Megler là phần mềm mã nguồn mở giúp chạy ứng dụng Android trên BlackBerry 10 mà không dùng Android Runtime 4.3 của BlackBerry. Các ứng dụng nhận Megler là <strong>Android 14</strong> (API 34); mỗi APK cài vào trở thành một ứng dụng riêng trên màn hình chính.</p>
 
-<p class="i18n" data-en="Megler shares its core with Megler for Windows 10 Mobile. It currently has &lt;strong&gt;two builds developed in parallel&lt;/strong&gt;: the original by Computershik73 and a fork by vietsman. Both are test builds.">Lõi của Megler dùng chung với dự án Megler for Windows 10 Mobile. Hiện dự án có <strong>hai bản được phát triển song song</strong>: bản gốc của Computershik73 và bản fork của vietsman. Cả hai đều là bản thử nghiệm.</p>
+<p class="i18n" data-en="Megler shares its core with Megler for Windows 10 Mobile. It is still a test build.">Lõi của Megler dùng chung với dự án Megler for Windows 10 Mobile. Đây vẫn là bản thử nghiệm.</p>
 
 <h2 id="tai-xuong" class="i18n" data-en="Download">Tải xuống</h2>
 
-<p class="i18n" data-en="Pick one of the two builds. Each button opens the latest release on GitHub; download the &lt;code&gt;.bar&lt;/code&gt; file under &lt;strong&gt;Assets&lt;/strong&gt;.">Chọn một trong hai bản. Nút bên dưới mở trang phát hành mới nhất trên GitHub, tại đó bạn tải file <code>.bar</code> trong mục <strong>Assets</strong>.</p>
+<p class="i18n" data-en="The button below opens the latest release on GitHub; download the &lt;code&gt;.bar&lt;/code&gt; file under &lt;strong&gt;Assets&lt;/strong&gt;.">Nút bên dưới mở trang phát hành mới nhất trên GitHub, tại đó bạn tải file <code>.bar</code> trong mục <strong>Assets</strong>.</p>
 
-<a class="btn-inline btn-primary i18n" href="https://github.com/Computershik73/megler-bb10/releases/latest" target="_blank" data-en="Computershik73: latest release">Computershik73: tải bản mới nhất</a>
-<a class="btn-inline btn-primary i18n" href="https://github.com/vietsman/megler-bb10/releases/latest" target="_blank" data-en="vietsman: latest release">vietsman: tải bản mới nhất</a>
+<a class="btn-inline btn-primary i18n" href="https://github.com/Computershik73/megler-bb10/releases/latest" target="_blank" data-en="Download Megler">Tải Megler</a>
 
 <div class="toc">
   <div class="toc-title i18n" data-en="&#9656; Contents">&#9656; Nội dung bài viết</div>
@@ -102,10 +101,10 @@
 
 <h2 id="cai-dat" class="i18n" data-en="Installation">Cách cài đặt</h2>
 
-<p class="i18n" data-en="Computershik73&#x27;s build also offers a ZIP kit that needs a Windows PC, SSH and the root key. This article takes the simpler way: install the &lt;code&gt;.bar&lt;/code&gt; like any other unsigned app.">Bản của Computershik73 còn có bộ cài bằng file ZIP cần máy tính Windows, SSH và khóa root. Bài này dùng cách đơn giản hơn: cài thẳng file <code>.bar</code> như mọi ứng dụng unsigned khác.</p>
+<p class="i18n" data-en="Megler also offers a ZIP kit that needs a Windows PC, SSH and the root key. This article takes the simpler way: install the &lt;code&gt;.bar&lt;/code&gt; like any other unsigned app.">Megler còn có bộ cài bằng file ZIP cần máy tính Windows, SSH và khóa root. Bài này dùng cách đơn giản hơn: cài thẳng file <code>.bar</code> như mọi ứng dụng unsigned khác.</p>
 
 <ol>
-  <li class="i18n" data-en="Download the latest &lt;code&gt;.bar&lt;/code&gt; of the build you chose and copy it to the phone (if downloaded on a computer).">Tải file <code>.bar</code> mới nhất của bản bạn chọn và chép vào máy (nếu tải bằng máy tính).</li>
+  <li class="i18n" data-en="Download the latest &lt;code&gt;.bar&lt;/code&gt; and copy it to the phone (if downloaded on a computer).">Tải file <code>.bar</code> mới nhất và chép vào máy (nếu tải bằng máy tính).</li>
   <li class="i18n" data-en="Install it on the rooted phone following the &lt;a href=&quot;/Pages/Unsigned-Bars.html&quot;&gt;unsigned bar guide&lt;/a&gt;.">Cài file trên máy đã root theo hướng dẫn <a href="/Pages/Unsigned-Bars.html">cài Unsigned Bar</a>.</li>
   <li class="i18n" data-en="Open Megler and &lt;strong&gt;allow all&lt;/strong&gt; the permissions it asks for.">Mở Megler, <strong>cho phép tất cả</strong> quyền khi máy hỏi.</li>
   <li class="i18n" data-en="On first start, wait a few minutes while it unpacks Android's files.">Lần mở đầu chờ vài phút để Megler giải nén các file Android.</li>
